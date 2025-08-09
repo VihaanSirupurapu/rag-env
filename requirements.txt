@@ -1,0 +1,7 @@
+langchain
+openai
+faiss-cpu
+streamlit
+PyMuPDF
+tiktoken
+python-dotenv
